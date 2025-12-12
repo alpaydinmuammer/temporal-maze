@@ -1,0 +1,5 @@
+{
+  "name": "Temporal Maze",
+  "description": "A minimalist, turn-based logic puzzle game where you navigate a dynamic maze. Master time, manage energy, and avoid shifting walls.",
+  "requestFramePermissions": []
+}
